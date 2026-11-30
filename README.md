@@ -8,6 +8,7 @@ Deze dataset van GoCDKey.nl bevat een maandelijkse prijsindex voor pc-games en e
 | --- | --- | --- |
 | [Prijsindex](prijsindex-2026-11-27.csv) | 12 maandstanden voor een vast mandje van 166 populaire pc-basisspellen | December 2025 tot en met november 2026 |
 | [Winkelaanbiedingen](aanbiedingen-2026-11-23.csv) | 150 prijzen onder 37 winkelnamen voor zes pc- en zes Xbox-edities | Momentopname van 23 november 2026 |
+| [Top 50 deals (30 nov 2026)](deals-2026-11-30.csv) | Actuele top 50 Nederlandse pc-game aanbiedingen uit `/api/v1/deals.json` | 30 november 2026 |
 
 ## Maandelijkse prijsindex
 
@@ -27,6 +28,7 @@ Elke rij bevat het spel, platform, de winkel, het winkeltype, de basisprijs, act
 ## Bronnen en gebruik
 
 - [Open data van GoCDKey.nl](https://gocdkey.nl/data) voor de oorspronkelijke export, velden en bronvermelding.
+- [Perskit & citeerbaar onderzoek](https://gocdkey.nl/pers) en [Betrouwbare keyshops & kassa-btw](https://gocdkey.nl/betrouwbare-keyshops) (Linktool B.V., zelfstandig en niet gelieerd aan gocdkeys.com).
 - [GoCDKey.nl-prijsindex](https://gocdkey.nl/prijsindex) voor de maandstanden, methode en beperkingen.
 - [Zo vergelijkt GoCDKey prijzen](https://gocdkey.nl/prijsvergelijking-werkwijze) voor winkeltypen, prijsbronnen en activering.
 - [Openbare prijskaarten van 23 november](https://hatseflatsh.github.io/gocdkey-prijsonderzoek/metingen/2026-11-23/) voor de oorspronkelijke peiling per editie.
