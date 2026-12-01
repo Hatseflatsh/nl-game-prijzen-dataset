@@ -6,6 +6,7 @@ Deze dataset van GoCDKey.nl bevat een maandelijkse prijsindex voor pc-games en e
 
 | Bestand | Inhoud | Periode |
 | --- | --- | --- |
+| [Console retail & digitaal NL (1 dec 2026)](console-retail-2026-12-01.csv) | 876 actuele winkelprijzen over 180 PS5-, Nintendo Switch/Switch 2- en Xbox-games (bol.com, Amazon.nl, Coolblue, MediaMarkt, Joybuy.nl, Nedgame, PlayStation Store, Nintendo eShop) | 1 december 2026 |
 | [Actuele top 50 deals (wekelijks bijgewerkt)](deals-latest.csv) | Laatste automatische weekexport uit `/api/v1/deals.json` (archief: [`deals-2026-11-30.csv`](deals-2026-11-30.csv)) | 2026-11-30 |
 | [Prijsindex](prijsindex-2026-11-27.csv) | 12 maandstanden voor een vast mandje van 166 populaire pc-basisspellen | December 2025 tot en met november 2026 |
 | [Winkelaanbiedingen](aanbiedingen-2026-11-23.csv) | 150 prijzen onder 37 winkelnamen voor zes pc- en zes Xbox-edities | Momentopname van 23 november 2026 |
@@ -25,6 +26,11 @@ GoCDKey neemt per spel per dag de laagste prijs bij een officiële winkel. De ma
 ## Momentopname voor pc en Xbox
 
 Elke rij bevat het spel, platform, de winkel, het winkeltype, de basisprijs, activatie, regio, editie, voorraadstatus en controletijd. `bronpagina` en `bron_api` verwijzen naar het spel. Tijdstempels eindigend op `Z` staan in UTC. In Nederland viel het peilmoment op 23 november rond 00.56–00.57 uur. Kortingscodes en afrekentoeslagen vallen buiten de peiling. De selectie is bruikbaar voor vergelijking van de opgenomen edities op dat ene meetmoment.
+
+
+## Console-prijspeiling Nederland (1 december 2026)
+
+`console-retail-2026-12-01.csv` bevat 876 winkelprijzen over 180 populaire fysieke en digitale consolegames in Nederland (381 PS5-rijen, 430 Nintendo Switch / Switch 2-rijen en 65 Xbox-rijen), gemeten bij o.a. MediaMarkt, Amazon.nl, Coolblue, bol.com, Joybuy.nl, Intertoys, Nedgame, PlayStation Store en Nintendo eShop. Inclusief verzendkosten (`shipping_eur`), fysiek/digitaal formaat (`format`) en directe link naar de actuele vergelijkingspagina op [Gocdkey.nl](https://gocdkey.nl).
 
 ## Bronnen en gebruik
 
