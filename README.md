@@ -7,7 +7,7 @@ Deze dataset van GoCDKey.nl bevat een maandelijkse prijsindex voor pc-games en e
 | Bestand | Inhoud | Periode |
 | --- | --- | --- |
 | [Console retail & digitaal NL (1 dec 2026)](console-retail-2026-12-01.csv) | 876 actuele winkelprijzen over 180 PS5-, Nintendo Switch/Switch 2- en Xbox-games (bol.com, Amazon.nl, Coolblue, MediaMarkt, Joybuy.nl, Nedgame, PlayStation Store, Nintendo eShop) | 1 december 2026 |
-| [Actuele top 50 deals (wekelijks bijgewerkt)](deals-latest.csv) | Laatste automatische weekexport uit `/api/v1/deals.json` (archief: [`deals-2026-11-30.csv`](deals-2026-11-30.csv)) | 2026-11-30 |
+| [Actuele top 50 deals (wekelijks bijgewerkt)](deals-latest.csv) | Laatste automatische weekexport uit `/api/v1/deals.json` (archief: [`deals-2026-12-07.csv`](deals-2026-12-07.csv)) | 2026-12-07 |
 | [Prijsindex](prijsindex-2026-11-27.csv) | 12 maandstanden voor een vast mandje van 166 populaire pc-basisspellen | December 2025 tot en met november 2026 |
 | [Winkelaanbiedingen](aanbiedingen-2026-11-23.csv) | 150 prijzen onder 37 winkelnamen voor zes pc- en zes Xbox-edities | Momentopname van 23 november 2026 |
 | [Top 50 deals (30 nov 2026)](deals-2026-11-30.csv) | Actuele top 50 Nederlandse pc-game aanbiedingen uit `/api/v1/deals.json` | 30 november 2026 |
